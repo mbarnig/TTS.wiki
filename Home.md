@@ -5,3 +5,5 @@ Welcome to the TTS wiki!
 * [Github Transformers](https://github.com/huggingface/transformers)
 * [Fine-tuning Parler TTS on a Specific Language](https://huggingface.co/blog/PHBJT/french-parler-tts)
 * [From multilingual speech to subtitles](https://tech.smile.eu/from-multilingual-speech-to-subtitles/)
+* [IMS-TOUCAN](https://github.com/DigitalPhonetics/IMS-Toucan)
+* [Controllable Text-to-Speech for over 7000 Languages](https://huggingface.co/spaces/Flux9665/MassivelyMultilingualTTS)
