@@ -7,3 +7,4 @@ Welcome to the TTS wiki!
 * [From multilingual speech to subtitles](https://tech.smile.eu/from-multilingual-speech-to-subtitles/)
 * [IMS-TOUCAN](https://github.com/DigitalPhonetics/IMS-Toucan)
 * [Controllable Text-to-Speech for over 7000 Languages](https://huggingface.co/spaces/Flux9665/MassivelyMultilingualTTS)
+* [Voice Cloning and TTS with IMS-Toucan and Red Hat OpenShift Data Science](https://www.redhat.com/en/blog/voice-cloning-and-tts-with-ims-toucan-and-red-hat-openshift-data-science)
